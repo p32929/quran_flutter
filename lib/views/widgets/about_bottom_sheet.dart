@@ -17,7 +17,8 @@ class AboutBottomSheet extends StatelessWidget {
         color: Theme.of(context).scaffoldBackgroundColor,
         borderRadius: const BorderRadius.vertical(top: Radius.circular(20)),
       ),
-      child: Column(
+      // Scrolls so every link can be reached on short or landscape screens.
+      child: SingleChildScrollView(child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         mainAxisSize: MainAxisSize.min,
         children: [
@@ -150,11 +151,18 @@ class AboutBottomSheet extends StatelessWidget {
                   'https://p32929.github.io', 
                   Icons.person
                 ),
+                const SizedBox(height: 12),
+                _buildLinkWithDescription(
+                  context,
+                  'Privacy Policy:',
+                  'https://sh0sh0.netlify.app/quran_privacy_policy',
+                  Icons.privacy_tip
+                ),
               ],
             ),
           ),
         ],
-      ),
+      )),
     );
   }
 

@@ -2,6 +2,18 @@
 
 All notable changes to Al Quran, newest first, by release.
 
+## [Unreleased]
+
+### Added
+- A Privacy Policy link in the About sheet, next to the other links.
+- The full privacy policy, in `PRIVACY_POLICY.md`: it names the app and the developer as on Google Play, every server the app contacts, and how to delete your data.
+
+### Changed
+- The Android app no longer lists the notification permission, which it never asked for. The playback controls do not need it.
+
+### Fixed
+- The About sheet scrolls, so all its links can be reached on short screens and in landscape.
+
 ## [2.0.1] - 2026-11-12
 
 ### Added

@@ -26,15 +26,16 @@ Counts in `[ ]` are guides, **not** text to paste.
 
 ## APP NAME / TITLE  (max 30 characters)
 
-**Recommended:**
+**In use on Google Play** (PRIVACY_POLICY.md must name exactly this title; if
+one changes, change the other):
 ```
-Quran: Read, Listen, Translate
+Al Quran - Audio & Translation
 ```
 `[30/30]`
 
-**Alternatives (keyword-first, ≤30):**
+**Alternatives (≤30):**
 ```
-Al Quran - Audio & Translation
+Quran: Read, Listen, Translate
 ```
 `[30/30]`
 ```
